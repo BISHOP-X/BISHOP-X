@@ -9,7 +9,7 @@
 
 ---
 
-I independently built and grew two marketplaces for digital services. Together, they’ve reached **200,000+ users** and generated **₦2 billion in revenue**.
+I independently built two marketplaces for digital services. Together, they’ve reached **200,000+ users** and generated **₦2 billion in revenue**.
 
 ### Currently building
 
