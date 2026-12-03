@@ -1,10 +1,7 @@
 <h1 align="center">Wisdom Innocent Nnaemeka</h1>
 
 <p align="center">
-  Software engineer &nbsp;·&nbsp; Lagos, Nigeria
-</p>
-
-<p align="center">
+  Software engineer &nbsp;·&nbsp; Lagos, Nigeria<br>
   <a href="https://linkedin.com/in/wisdom-innocent-a35910354">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:wisdomthedev@gmail.com">Email</a>
@@ -12,20 +9,23 @@
 
 ---
 
-### Selected work
+I independently built and grew two marketplaces for digital services. Together, they’ve reached **200,000+ users** and generated **₦2 billion in revenue**.
 
-**Active Store**  
-A marketplace for social media accounts. Around **150,000 users** and **₦1.9 billion in revenue** to date.
+### Currently building
 
-**Magic Mall**  
-My second marketplace in the social media space.
+**[FirstOption](https://firstoption.com.ng)** — Send and collect money on WhatsApp. Businesses can share a payment link in the same chat where a customer placed an order.
 
-**Billy**  
-The app I’m building now.
+**[Billy](https://billyapp.org)** — Pay bills, buy gift cards, and get foreign phone numbers from one naira wallet.
 
-### Toolkit
+### Engineering
 
-`TypeScript` `Node.js` `PostgreSQL` `React` `Python`
+**Languages** · TypeScript, Python, Java, SQL  
+**Stack** · React, Next.js, Node.js, PostgreSQL, Supabase
+
+### Background
+
+**[IHS Towers](https://www.ihstowers.com/)** · Software Engineer  
+**[Babcock University](https://babcock.edu.ng/)** · BSc Software Engineering
 
 ---
 
