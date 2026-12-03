@@ -13,7 +13,7 @@ I independently built two marketplaces for digital services. Together, they’ve
 
 ### Currently building
 
-**[FirstOption](https://firstoption.com.ng)** — Send and collect money on WhatsApp. Businesses can share a payment link in the same chat where a customer placed an order.
+**[FirstOption](https://thefirstoption.com.ng)** — Send and collect money on WhatsApp. Businesses can share a payment link in the same chat where a customer placed an order.
 
 **[Billy](https://billyapp.org)** — Pay bills, buy gift cards, and get foreign phone numbers from one naira wallet.
 
